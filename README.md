@@ -5,9 +5,8 @@
 ## 🚀 快速启动
 
 ```bash
-cd tailwind/univer-demo
-npm install
-npm run dev
+pnpm install
+pnpm dev
 ```
 
 浏览器打开 `http://localhost:5173` 即可看到：
